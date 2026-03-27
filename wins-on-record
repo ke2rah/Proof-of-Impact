@@ -1,0 +1,63 @@
+CURRENT ROLE IMPACT PORTFOLIO
+The following represents key wins and contributions delivered in my current role as a Salesforce CPQ Support Analyst at Highspring, from Oct 2025 to Present. Each entry reflects a real operational challenge, the action taken, and the measurable outcome delivered.
+01  Built the Team's First Zendesk SOP from Scratch   
+Process & SOP Development
+THE CHALLENGE
+From October 2025 through February 2026, the team operated with no formal process for handling incoming Zendesk tickets —no standardized workflow for routing users, gathering information, or managing unresponsive tickets. This created inconsistency, missed handoffs, and cross-team friction.
+THE ACTION
+Independently developed a comprehensive SOP to fill the gap. Raised the issue proactively during a daily standup, walked the team through the process live via screen share, and immediately looped in both the manager and team lead to ensure visibility at the right levels.
+THE IMPACT
+In one meeting, a personal initiative became a team asset. The lead requested the document on the spot. The SOP became the team's first formal standard for Zendesk ticket delegation, improving response consistency, user routing, and cross-team collaboration.
+Result: Closed a 4-month process gap. Zero SOPs existed before. One comprehensive standard now governs the entire team.
+
+02  Eliminated 100% of Unnecessary Engineering Escalations   
+Workflow Optimization & Bottleneck Reduction
+THE CHALLENGE
+Tier 1 Support lacked permissions to resolve 'Working as Designed' or 'User Error' cases involving incorrect data records. This forced every simple record deletion through Senior Business Analysts and Developers, creating artificial bottlenecks, increased resolution time, and unnecessary cross-team dependency.
+THE ACTION
+Proposed and secured approval for a revised permission structure and a new Self-Service triage protocol. Partnered with Development Leadership to grant specific deletion rights to Tier 1, backed by a clear business case. Implemented a standardized labeling system to categorize non-bug resolutions and established a new SOP for immediate closure at first point of contact.
+THE IMPACT
+Eliminated 100% of manual escalation requests for administrative deletions, freeing Senior BAs and Developers to focus exclusively on high-priority roadmap items. Accelerated the Ticket-to-Close cycle for user-error cases and created a repeatable tagging framework that now informs future training and UI decisions.
+Result: 100% reduction in unnecessary escalations. Dev bandwidth fully recovered for roadmap priorities.
+
+03  Resolved VP-Level Executive Escalation Within 24 Hours   
+Executive Escalation & High-Stakes Resolution
+THE CHALLENGE
+Sales leadership was blocked from sending critical contract documents due to a system error, while a separate configuration issue prevented deals from moving forward during a key holiday period. Both issues directly impacted revenue and required immediate resolution.
+THE ACTION
+Quickly assessed urgency, escalated directly to IT Applications Manager via cell, provided complete ticket details upfront, and facilitated a seamless cross-functional handoff. During the holiday escalation, navigated staffing constraints by contacting the manager for guidance, then reaching the technical lead directly to expedite resolution overnight.
+THE IMPACT
+Both issues resolved same day or within 24 hours. VP of Sales unblocked and able to proceed with urgent customer contracts. Customer contract unblocked during holiday staffing with zero SLA breach. Delivered under direct executive scrutiny.
+Result: Two VP-level escalations resolved under pressure. Zero revenue delays. Executive confidence maintained.
+
+04  Reduced Workload Variance by 83% with Dual Scheduling Framework   
+Workforce Optimization & Strategic Problem-Solving
+THE CHALLENGE
+The team had an 83% workload variance with analysts working anywhere from 12 to 24 days over a 4-week period. No equitable scheduling framework existed, creating morale risk during a critical vendor transition and go-live period for Beazer Homes.
+THE ACTION
+Volunteered to solve the problem without being asked. Designed two complete scheduling models — a 5-day and 4-day work week option — balancing 15+ competing constraints including individual availability, weekend coverage minimums, payroll compliance, and fairness rotation. Iterated through 5 refinement rounds incorporating peer and management feedback before presenting.
+THE IMPACT
+Both options approved by two managers. Workload variance dropped from 83% to 0%. Every analyst works exactly 40 hours per week with equitable weekend distribution. Management capacity freed during peak transition period. Team morale risk eliminated.
+Result: 83% variance reduced to 0%. Dual-manager approval. Team-wide scheduling equity achieved.
+
+05  Proactively Protected Team SLA Metrics Before a Violation Occurred   
+SLA Management & Proactive Leadership
+THE CHALLENGE
+The Tier 1 team participates in a mandatory daily standup from 9:00 to 9:30 AM alongside the Dev Team, QA (Quality Assurance), and UAT (User Acceptance Testing) Leaders, and the Salesforce Administrator. During this window, actively monitoring Zendesk simultaneously creates a real risk of missed tickets and SLA violations that do not reflect actual team performance.
+THE ACTION
+Identified the operational overlap before it caused a violation. Raised a formal recommendation to management proposing that the daily 30-minute standup window be recognized within SLA guidelines so the team is not penalized for ticket response times during a scheduled, mandatory meeting.
+THE IMPACT
+Brought a practical, low-lift solution to leadership before it became a recurring issue. Protected the team's SLA metrics from being skewed by an unavoidable operational conflict. Demonstrated awareness of how daily workflows interact with performance standards.
+Result: SLA risk identified and addressed proactively. Team performance metrics protected before a single violation occurred.
+
+06  Identified & Submitted High-Priority Training Topics to IT Leadership   Knowledge Sharing & Continuous Improvement
+THE CHALLENGE
+Recurring Tier 1 inquiries around pricing discrepancies between Salesforce and JDE, and internal commissions not populating on submitted deals, lacked standardized resolution paths. These recurring pain points were creating unnecessary escalations and downstream errors across the team.
+THE ACTION
+In response to a direct request from the leading IT contractor, identified both issues as high-priority training topics and submitted them to the Salesforce Training Continuum, held weekly every Thursday. Grounded both submissions in real, frequently occurring Tier 1 data to ensure practical relevance.
+THE IMPACT
+Both topics advanced to the weekly training agenda, establishing clear resolution guidance for the full team. Reduced repeat escalations on both issues going forward and demonstrated direct responsiveness to a key IT stakeholder.
+Result: Two recurring pain points escalated into team-wide training. Repeat escalations reduced. IT stakeholder confidence reinforced.
+
+A NOTE TO THE READER
+The work in this portfolio wasn’t assigned. I identified gaps and took initiative to solve them. This isn’t a list of responsibilities. It reflects how I approach problems and the results I deliver.
